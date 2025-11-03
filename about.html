@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>La QEON Restaurant - Tentang Kami</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zalando+Sans+Expanded:ital,wght@0,200..900;1,200..900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <header>
+    <nav>
+      <div class="logo">
+        <img src="assets/image/logo.png" alt="Logo" />
+        <span>La QEON Restaurant</span>
+      </div>
+      <ul id="nav-links">
+        <li><a href="index.html">Beranda</a></li>
+        <li><a href="about.html" class="active">Tentang Kami</a></li>
+      </ul>
+      <div class="hamburger" onclick="toggleMenu()">☰</div>
+    </nav>
+  </header>
+
+
+    <div class="slider-layout">
+      <div class="slider-container">
+
+        <div class="slider active">
+          <img src="assets/image/Darkcafe1.jpg" alt="Ramdhan Fathin Al Ayyubi">
+          <div class="caption">
+            <h1>Ramdhan Fathin Al Ayyubi</h1>
+            <p>UI / UX & Front End Dev</p>
+          </div>
+        </div>
+
+        <div class="slider">
+          <img src="assets/image/Darkcafe2.jpg" alt="Farrel Dwi Irawan">
+          <div class="caption">
+            <h1>Farrel Dwi Irawan</h1>
+            <p>Back End Dev</p>
+          </div>
+        </div>
+
+        <div class="slider">
+          <img src="assets/image/Darkcafe3.jpg" alt="M Afif Fahrurrozi">
+          <div class="caption">
+            <h1>M Afif Fahrurrozi</h1>
+            <p>Copy Writer / Presenter</p>
+          </div>
+        </div>
+
+        <div class="slider">
+          <img src="assets/image/Darkcafe4.jpg" alt="Farhan Arya Satya">
+          <div class="caption">
+            <h1>Farhan Arya Satya</h1>
+            <p>Designer / Manager Project</p>
+          </div>
+        </div>
+
+        <button class="nav prev">&#8592;</button>
+        <button class="nav next">&#8594;</button>
+
+
+        <div class="dots-container"></div>
+
+      </div>
+    </div>
+  </section>
+
+
+  
+  <section class="about">
+    <h2>Tentang Kami</h2>
+    <p>Website ini dibuat oleh kelompok QEON XI RPL A sebagai bagian dari tugas pembuatan website dengan tema Restoran.</p>
+
+  
+  <section class="visi-misi reveal">
+    <h2>Visi & Misi</h2>
+    <p><b>Visi:</b> Menjadi restoran terbaik yang menyajikan makanan Nusantara berkelas internasional.</p>
+    <p><b>Misi:</b></p>
+    <ul>
+      <li>Menyajikan makanan sehat dan lezat.</li>
+      <li>Memberikan pelayanan ramah dan cepat.</li>
+      <li>Mempromosikan budaya kuliner Indonesia.</li>
+    </ul>
+  </section>
+
+  
+  <section class="timeline reveal">
+    <h2>Perjalanan Kelompok</h2>
+    <div class="timeline-container">
+      <div class="timeline-item">01 - 10 - 2025 - Pembentukan Tim</div>
+      <div class="timeline-item">01 - 10 - 2025 - Mulai Pengerjaan Project</div>
+      <div class="timeline-item">01 - 10 - 2025 - Pengujian / Finishing</div>
+    </div>
+  </section>
+
+<footer class="footer">
+  <div class="footer-container">
+    <div class="footer-about">
+      <h2>La QEON</h2>
+      <p>
+        Menyajikan pengalaman kuliner terbaik dengan cita rasa khas dan suasana yang elegan. 
+        Kunjungi kami dan rasakan kehangatan pelayanan kami.
+      </p>
+    </div>
+
+    <div class="footer-links">
+      <h3>Tautan Cepat</h3>
+      <ul>
+        <li><a href="index.html">Beranda</a></li>
+        <li><a href="about.html">Tentang Kami</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="contact.html">Kontak</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-contact">
+      <h3>Hubungi Kami</h3>
+      <p><strong>Alamat:</strong> Jl. Raya Kuliner No.10, Jakarta</p>
+      <p><strong>Telepon:</strong> +62 812 3456 7890</p>
+      <p><strong>Email:</strong> info@laqeon.com</p>
+    </div>
+
+    <div class="footer-social">
+      <h3>Ikuti Kami</h3>
+      <div class="social-icons">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="#"><i class="fab fa-youtube"></i></a>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2025 La QEON Restaurant. All Rights Reserved.</p>
+  </div>
+</footer>
+
+  <script>
+    function toggleMenu() {
+      document.getElementById("nav-links").classList.toggle("active");
+    }
+  </script>
+  <script src="script.js"></script>
+
+</body>
+</html>
